@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fariz Fahrul Rizki | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#0a0a0a;color:#fff}
+
+nav{position:fixed;width:100%;top:0;display:flex;justify-content:space-between;padding:20px 40px;background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);z-index:1000}
+nav h1{color:#ff2e2e}
+nav a{color:#ccc;margin-left:20px;text-decoration:none}
+nav a:hover{color:#fff}
+
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(circle,#1a0000,#000)}
+.hero h1{font-size:56px;background:linear-gradient(90deg,#ff0000,#ff6b6b);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero .role{font-size:18px;margin-top:10px}
+.hero .info{margin-top:15px;font-size:14px;color:#aaa}
+.hero .btn{margin-top:25px;padding:14px 30px;border-radius:30px;background:linear-gradient(90deg,#ff0000,#ff4d4d);color:#fff;text-decoration:none}
+
+.container{max-width:1100px;margin:auto;padding:100px 20px}
+section{margin-bottom:80px}
+h2{color:#ff4d4d;margin-bottom:25px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+
+.card{background:linear-gradient(145deg,#1a1a1a,#2a0000);padding:25px;border-radius:15px;border:1px solid rgba(255,0,0,0.2);transition:0.3s}
+.card:hover{transform:translateY(-10px);box-shadow:0 15px 35px rgba(255,0,0,0.3)}
+
+.contact-box{text-align:center}
+
+.contact-box a{
+  display:block;
+  margin-top:10px;
+  padding:12px;
+  border-radius:10px;
+  text-decoration:none;
+  color:#fff;
+  background:#1a1a1a;
+  transition:0.3s;
+}
+
+.contact-box a:hover{
+  background:#ff0000;
+  transform:scale(1.05);
+}
+
+.icon{
+  margin-right:10px;
+  color:#ff4d4d;
+}
+
+footer{text-align:center;padding:30px;color:#666}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>Fariz</h1>
+  <div>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>Fariz Fahrul Rizki</h1>
+  <p class="role">Reliable Operational Support with Real-World Experience</p>
+  <p class="info">📍 Tasikmalaya | 📞 0831-8876-6913 | 📧 farizfahrul95@gmail.com</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</div>
+
+<div class="container">
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+   <p>
+Saya adalah lulusan SMK Teknik Perangkat Lunak yang memiliki pengalaman kerja nyata di bidang operasional restoran dan logistik gudang. Dalam pengalaman tersebut, saya terbiasa menangani berbagai tanggung jawab mulai dari pelayanan pelanggan, pengelolaan transaksi, hingga pengawasan operasional harian.
+</p>
+
+<p>
+Saya dikenal sebagai pribadi yang disiplin, bertanggung jawab, dan mampu bekerja secara cepat dalam lingkungan kerja yang dinamis dan penuh tekanan. Selain itu, saya memiliki kemampuan dalam manajemen stok, menjaga kualitas pelayanan, serta memastikan setiap proses operasional berjalan dengan efektif dan efisien.
+</p>
+
+<p>
+Dengan kemampuan adaptasi yang baik dan semangat belajar yang tinggi, saya siap untuk terus berkembang menjadi tenaga profesional yang dapat memberikan kontribusi nyata, baik di bidang operasional maupun administrasi.
+</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Restaurant Operations</h3>
+      <p>Cook, Cashier & Supervisor</p>
+      <ul style="margin-top:10px; padding-left:18px; color:#ccc; font-size:14px;">
+        <li>Mengelola proses memasak dan memastikan kualitas makanan tetap konsisten</li>
+        <li>Melayani pelanggan dengan cepat, ramah, dan profesional</li>
+        <li>Mengelola transaksi harian serta pencatatan keuangan sederhana</li>
+        <li>Mengatur dan mengontrol stok bahan baku agar tetap tersedia</li>
+        <li>Mengawasi operasional harian dan memastikan tim bekerja efektif</li>
+      </ul>
+      <p style="margin-top:10px; font-size:13px; color:#ff4d4d;">
+        Skills: Customer Service, Operational Management, Cash Handling, Stock Control, Team Coordination, Time Management
+      </p>
+    </div>
+    <div class="card">
+      <h3>Warehouse Staff</h3>
+      <p>Sorting & Logistics</p>
+      <ul style="margin-top:10px; padding-left:18px; color:#ccc; font-size:14px;">
+        <li>Melakukan sortir dan pengelompokan barang berdasarkan kategori dan tujuan pengiriman</li>
+        <li>Membantu proses bongkar muat dengan efisien dan aman</li>
+        <li>Menjaga kerapihan serta keteraturan area gudang</li>
+        <li>Memastikan alur barang berjalan lancar untuk mendukung operasional</li>
+        <li>Bekerja cepat dan teliti dalam lingkungan kerja yang dinamis</li>
+      </ul>
+      <p style="margin-top:10px; font-size:13px; color:#ff4d4d;">
+        Skills: Warehouse Handling, Stock Management, Teamwork, Time Efficiency, Physical Endurance
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Operational Management</h3>
+      <p>Mengelola operasional harian dengan efisien dan terstruktur</p>
+    </div>
+
+    <div class="card">
+      <h3>Customer Service</h3>
+      <p>Melayani pelanggan dengan cepat, ramah, dan profesional</p>
+    </div>
+
+    <div class="card">
+      <h3>Stock Management</h3>
+      <p>Mengelola dan mengontrol stok barang secara efektif</p>
+    </div>
+
+    <div class="card">
+      <h3>Cash Handling</h3>
+      <p>Mengelola transaksi dan pencatatan keuangan sederhana</p>
+    </div>
+
+    <div class="card">
+      <h3>Teamwork & Coordination</h3>
+      <p>Bekerja sama dalam tim untuk mencapai target operasional</p>
+    </div>
+
+    <div class="card">
+      <h3>Basic Excel & Administration</h3>
+      <p>Penggunaan dasar Excel untuk pencatatan dan laporan</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card contact-box">
+    <a href="tel:+6283188766913"><i class="fa-solid fa-phone icon"></i>Call Me</a>
+    <a href="mailto:farizfahrul95@gmail.com"><i class="fa-solid fa-envelope icon"></i>Email Me</a>
+    <a href="https://wa.me/6283188766913" target="_blank"><i class="fa-brands fa-whatsapp icon"></i>WhatsApp</a>
+    <a href="#" target="_blank"><i class="fa-brands fa-linkedin icon"></i>LinkedIn (Coming Soon)</a>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 Fariz Portfolio</p>
+</footer>
+
+</body>
+</html>
